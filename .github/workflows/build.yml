@@ -24,10 +24,11 @@ jobs:
           gradle-version: '9.2.1'
 
       - name: Zbuduj moda
+        working-directory: BiologiaBezTajemnic-Fabric-1.21.11-quiz-source
         run: gradle build
 
       - name: Zapisz plik JAR
         uses: actions/upload-artifact@v4
         with:
           name: BiologiaBezTajemnic-JAR
-          path: build/libs/*.jar
+          path: BiologiaBezTajemnic-Fabric-1.21.11-quiz-source/build/libs/*.jar
